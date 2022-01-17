@@ -8,7 +8,7 @@ When launched, the program begins to record. It records only these events:
 
 * Left-Click
 * Right-Click
-* Paste (Function Button define in config.txt)
+* Paste single value or a list (Function Button define and separator for list defined in config.txt)
 * Pause recording (Function Button define in config.txt)
 * Continue recording (Function Button define in config.txt)
 * Stop recording (Function Button define in config.txt)
